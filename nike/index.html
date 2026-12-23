@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nike — Redesign</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <svg width="60" height="22" viewBox="0 0 1200 420" fill="currentColor">
+        <path d="M0 420L1200 0L240 420z"/>
+      </svg>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">New & Featured</a></li>
+      <li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li>
+      <li><a href="#">Kids</a></li>
+      <li><a href="#">Sale</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-btn" title="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+      </a>
+      <a href="#" class="icon-btn" title="Favorites">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+      </a>
+      <a href="#" class="icon-btn" title="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-text">JUST DO IT</div>
+    <div class="hero-content">
+      <span class="hero-label">New Release</span>
+      <h1>Air Max<br/><span class="hero-accent">Pulse</span></h1>
+      <p>Designed to move with you. Engineered for performance. Built for the streets.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-white">Shop Now</a>
+        <a href="#" class="btn-outline-dark">Explore →</a>
+      </div>
+    </div>
+    <div class="hero-shoe">
+      <div class="shoe-shadow"></div>
+      <div class="shoe-shape">
+        <!-- SVG shoe silhouette -->
+        <svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" width="500">
+          <!-- Sole -->
+          <ellipse cx="250" cy="240" rx="210" ry="28" fill="#222"/>
+          <!-- Main upper -->
+          <path d="M60 200 Q80 120 180 90 Q260 65 340 80 Q420 95 440 150 Q460 180 440 200 Z" fill="#f5f5f5"/>
+          <!-- Overlay -->
+          <path d="M100 195 Q130 130 200 105 Q270 82 340 90 Q400 100 420 150 Q380 170 300 175 Q200 182 100 195Z" fill="#e8e8e8"/>
+          <!-- Swoosh -->
+          <path d="M110 175 Q200 100 380 130 Q290 145 200 160 Q150 168 110 175Z" fill="#111" opacity="0.9"/>
+          <!-- Toe box -->
+          <path d="M60 200 Q75 170 110 155 Q90 180 80 200Z" fill="#ddd"/>
+          <!-- Laces -->
+          <line x1="180" y1="100" x2="200" y2="175" stroke="#ccc" stroke-width="3" opacity="0.6"/>
+          <line x1="210" y1="92" x2="220" y2="170" stroke="#ccc" stroke-width="3" opacity="0.6"/>
+          <line x1="240" y1="86" x2="242" y2="168" stroke="#ccc" stroke-width="3" opacity="0.6"/>
+          <line x1="270" y1="84" x2="264" y2="168" stroke="#ccc" stroke-width="3" opacity="0.6"/>
+          <!-- Heel -->
+          <path d="M400 155 Q445 160 445 200 Q420 210 400 200Z" fill="#e0e0e0"/>
+          <!-- Air unit -->
+          <ellipse cx="380" cy="210" rx="40" ry="12" fill="rgba(255,50,50,0.4)"/>
+          <ellipse cx="380" cy="210" rx="30" ry="8" fill="rgba(255,50,50,0.6)"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-val">Air</span>
+        <span class="stat-desc">Cushioning</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-val">360°</span>
+        <span class="stat-desc">Breathability</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-val">$180</span>
+        <span class="stat-desc">Starting at</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="cat-card cat-running">
+      <div class="cat-overlay"></div>
+      <div class="cat-content">
+        <span class="cat-tag">Performance</span>
+        <h3>Running</h3>
+        <a href="running.html">Shop →</a>
+      </div>
+    </div>
+    <div class="cat-card cat-training">
+      <div class="cat-overlay"></div>
+      <div class="cat-content">
+        <span class="cat-tag">Training</span>
+        <h3>Gym & Training</h3>
+        <a href="training.html">Shop →</a>
+      </div>
+    </div>
+    <div class="cat-card cat-lifestyle">
+      <div class="cat-overlay"></div>
+      <div class="cat-content">
+        <span class="cat-tag">Lifestyle</span>
+        <h3>Streetwear</h3>
+        <a href="streetwear.html">Shop →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="products">
+    <div class="products-header">
+      <h2>Trending Now</h2>
+      <a href="#" class="view-all">View All →</a>
+    </div>
+    <div class="products-grid">
+
+      <a class="product-card" href="air-force.html" style="text-decoration:none;color:inherit;display:block">
+        <div class="product-img-wrap red-bg">
+          <span class="badge">New</span>
+          <div class="product-shoe shoe-red"></div>
+        </div>
+        <div class="product-info">
+          <div class="product-colors">
+            <span class="color-dot" style="background:#e53935"></span>
+            <span class="color-dot" style="background:#111"></span>
+            <span class="color-dot" style="background:#fff; border:1px solid #ddd"></span>
+          </div>
+          <h4>Nike Air Force 1</h4>
+          <p class="product-sub">Men's Shoes</p>
+          <span class="product-price">$110</span>
+        </div>
+      </a>
+
+      <a class="product-card" href="running.html" style="text-decoration:none;color:inherit;display:block">
+        <div class="product-img-wrap black-bg">
+          <span class="badge sale-badge">Sale</span>
+          <div class="product-shoe shoe-black"></div>
+        </div>
+        <div class="product-info">
+          <div class="product-colors">
+            <span class="color-dot" style="background:#111"></span>
+            <span class="color-dot" style="background:#1565c0"></span>
+          </div>
+          <h4>Nike React Infinity</h4>
+          <p class="product-sub">Running Shoes</p>
+          <span class="product-price"><s style="opacity:0.4">$160</s> $129</span>
+        </div>
+      </a>
+
+      <a class="product-card" href="air-zoom.html" style="text-decoration:none;color:inherit;display:block">
+        <div class="product-img-wrap blue-bg">
+          <div class="product-shoe shoe-blue"></div>
+        </div>
+        <div class="product-info">
+          <div class="product-colors">
+            <span class="color-dot" style="background:#1565c0"></span>
+            <span class="color-dot" style="background:#e53935"></span>
+          </div>
+          <h4>Air Zoom Pegasus 41</h4>
+          <p class="product-sub">Women's Running</p>
+          <span class="product-price">$130</span>
+        </div>
+      </a>
+
+      <a class="product-card" href="streetwear.html" style="text-decoration:none;color:inherit;display:block">
+        <div class="product-img-wrap gray-bg">
+          <span class="badge">Hot</span>
+          <div class="product-shoe shoe-gray"></div>
+        </div>
+        <div class="product-info">
+          <div class="product-colors">
+            <span class="color-dot" style="background:#9e9e9e"></span>
+            <span class="color-dot" style="background:#ff6f00"></span>
+            <span class="color-dot" style="background:#111"></span>
+          </div>
+          <h4>Nike Dunk Low</h4>
+          <p class="product-sub">Lifestyle Shoes</p>
+          <span class="product-price">$115</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP BANNER -->
+  <section class="membership">
+    <div class="member-content">
+      <span class="member-tag">Nike Membership</span>
+      <h2>Move, Shop, Celebrate.<br/>Together.</h2>
+      <p>Get free shipping, member-exclusive products, expert guidance, and inspiring stories by joining Nike Membership — it's free.</p>
+      <a href="#" class="btn-black">Join Us Free</a>
+    </div>
+    <div class="member-visual">
+      <div class="member-card">
+        <div class="member-card-logo">
+          <svg width="40" height="15" viewBox="0 0 1200 420" fill="white">
+            <path d="M0 420L1200 0L240 420z"/>
+          </svg>
+        </div>
+        <div class="member-name">Ahmad Karimov</div>
+        <div class="member-level">Gold Member</div>
+        <div class="member-points">12,480 pts</div>
+        <div class="member-bar-wrap">
+          <div class="member-bar"><div class="member-fill" style="width:62%"></div></div>
+          <span>62% to Platinum</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES / ATHLETES -->
+  <section class="stories">
+    <h2>Built for Champions</h2>
+    <div class="stories-grid">
+      <div class="story-card">
+        <div class="story-img athlete-1"></div>
+        <div class="story-body">
+          <span class="story-tag">Running</span>
+          <h4>"Every step is progress."</h4>
+          <p>Eliud Kipchoge on what it means to push beyond your limits.</p>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="story-img athlete-2"></div>
+        <div class="story-body">
+          <span class="story-tag">Basketball</span>
+          <h4>"Fear is not real."</h4>
+          <p>LeBron James on mental strength and training in the offseason.</p>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="story-img athlete-3"></div>
+        <div class="story-body">
+          <span class="story-tag">Football</span>
+          <h4>"Play like you mean it."</h4>
+          <p>Cristiano Ronaldo on dedication and the daily grind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h4>Find a Store</h4>
+        <ul>
+          <li><a href="#">Nike App</a></li>
+          <li><a href="#">Nike SNKRS App</a></li>
+          <li><a href="#">Nike Run Club</a></li>
+          <li><a href="#">Nike Training Club</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Order Status</a></li>
+          <li><a href="#">Shipping & Delivery</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Nike</a></li>
+          <li><a href="#">Newsroom</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Promotions & Discounts</h4>
+        <ul>
+          <li><a href="#">Student Discount</a></li>
+          <li><a href="#">Military Discount</a></li>
+          <li><a href="#">Nike Membership</a></li>
+          <li><a href="#">Birthday Discount</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-swoosh">
+        <svg width="40" height="15" viewBox="0 0 1200 420" fill="#555">
+          <path d="M0 420L1200 0L240 420z"/>
+        </svg>
+      </div>
+      <p>© 2026 Nike, Inc. All Rights Reserved — Redesigned by Kiro</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

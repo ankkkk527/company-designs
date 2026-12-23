@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Billing — Stripe</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="product.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="logo-icon">⚡</span>
+      <a href="index.html" style="text-decoration:none"><span class="logo-text">stripe</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="billing.html" style="color:#635bff">Products</a></li>
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Developers</a></li>
+      <li><a href="#">Pricing</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-link-plain">Sign in</a>
+      <a href="#" class="btn-nav">Start now →</a>
+    </div>
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="index.html">Stripe</a><span>›</span>
+    <a href="#">Products</a><span>›</span>
+    <span>Billing</span>
+  </div>
+
+  <section class="page-hero hero-billing">
+    <div class="hero-orb orb-purple" style="background:radial-gradient(circle,#a855f7,transparent)"></div>
+    <div class="hero-orb orb-green" style="background:radial-gradient(circle,#635bff,transparent)"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🔄 Billing</div>
+      <h1>Subscription billing<br/><span class="gradient-text">that scales.</span></h1>
+      <p>Build and manage your recurring revenue business with smart subscription logic, flexible pricing models, and automatic retries.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">Start free trial</a>
+        <a href="#" class="btn-outline-light">See pricing →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="glass-card" style="min-width:320px">
+        <div style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:16px;font-weight:600">MRR OVERVIEW</div>
+        <div style="font-size:40px;font-weight:800;color:white;letter-spacing:-2px;margin-bottom:4px">$84,320</div>
+        <div style="font-size:13px;color:#00d4aa;margin-bottom:20px">↑ 18.4% this month</div>
+        <!-- Mini bar chart -->
+        <div style="display:flex;align-items:flex-end;gap:6px;height:60px;margin-bottom:20px">
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:50%"></div>
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:65%"></div>
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:55%"></div>
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:80%"></div>
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:70%"></div>
+          <div style="flex:1;background:rgba(99,91,255,0.3);border-radius:4px 4px 0 0;height:90%"></div>
+          <div style="flex:1;background:#635bff;border-radius:4px 4px 0 0;height:100%"></div>
+        </div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#635bff20">👤</div>
+          <div class="row-info"><span class="row-name">New subscriber</span><span class="row-sub">Pro Plan · Monthly</span></div>
+          <span class="row-amount amount-green">+$49/mo</span>
+        </div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#00d4aa20">⬆️</div>
+          <div class="row-info"><span class="row-name">Plan upgrade</span><span class="row-sub">Starter → Pro</span></div>
+          <span class="row-amount amount-green">+$30/mo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="section-label">Billing</div>
+    <h2>Subscription logic as complex as your business needs.</h2>
+    <p>Stripe Billing handles all the complexity of recurring billing — from free trials to usage-based pricing.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#a855f7,#7c3aed)">📋</div>
+        <h3>Flexible Pricing</h3>
+        <p>Flat-rate, per-seat, usage-based, or tiered — model any pricing structure with ease.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#635bff,#4f46e5)">🔄</div>
+        <h3>Smart Retries</h3>
+        <p>Intelligent retry logic recovers failed payments before customers churn.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#00d4aa,#00a37a)">📊</div>
+        <h3>Revenue Recognition</h3>
+        <p>Automate ASC 606 and IFRS 15 revenue recognition across all billing models.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#f7b731,#e67e22)">🧾</div>
+        <h3>Invoicing</h3>
+        <p>Send beautiful, branded invoices and get paid faster with smart payment links.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#06b6d4,#0284c7)">🔔</div>
+        <h3>Dunning Management</h3>
+        <p>Automated email sequences that recover revenue from failed payments.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#ff7043,#e64a19)">⚡</div>
+        <h3>Customer Portal</h3>
+        <p>Let customers manage their own subscriptions, invoices, and payment methods.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-row">
+    <div class="stat-item"><div class="stat-num">3x</div><div class="stat-label">Faster subscription setup vs custom billing</div></div>
+    <div class="stat-item"><div class="stat-num">30%</div><div class="stat-label">Average reduction in churn with smart retries</div></div>
+    <div class="stat-item"><div class="stat-num">99.99%</div><div class="stat-label">Billing API uptime</div></div>
+    <div class="stat-item"><div class="stat-num">50M+</div><div class="stat-label">Subscriptions managed globally</div></div>
+  </div>
+
+  <div class="cta-strip">
+    <h2>Launch your subscription business.</h2>
+    <p>Start free and scale as you grow.</p>
+    <a href="#" class="btn-white">Get started free →</a>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Stripe, Inc. — <a href="index.html">Back to Stripe Home</a></p>
+      <p>Redesigned by Kiro</p>
+    </div>
+  </footer>
+  <script src="product.js"></script>
+</body>
+</html>

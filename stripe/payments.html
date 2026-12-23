@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payments — Stripe</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="product.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="logo-icon">⚡</span>
+      <a href="index.html" style="text-decoration:none"><span class="logo-text">stripe</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="payments.html" style="color:var(--stripe-purple,#635bff)">Products</a></li>
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Developers</a></li>
+      <li><a href="#">Pricing</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-link-plain">Sign in</a>
+      <a href="#" class="btn-nav">Start now →</a>
+    </div>
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="index.html">Stripe</a><span>›</span>
+    <a href="#">Products</a><span>›</span>
+    <span>Payments</span>
+  </div>
+
+  <section class="page-hero hero-payments">
+    <div class="hero-orb orb-purple"></div>
+    <div class="hero-orb orb-green"></div>
+    <div class="hero-content">
+      <div class="hero-badge">💳 Payments</div>
+      <h1>Accept payments,<br/><span class="gradient-text">everywhere.</span></h1>
+      <p>A complete payments platform engineered for growth. Support 135+ currencies, 40+ payment methods, and global customers out of the box.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">Start for free</a>
+        <a href="#" class="btn-outline-light">View docs →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="glass-card">
+        <div style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:16px;font-weight:600">RECENT TRANSACTIONS</div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#635bff20">💳</div>
+          <div class="row-info"><span class="row-name">Visa •••• 4242</span><span class="row-sub">Card payment · 2s ago</span></div>
+          <span class="row-amount amount-green">+$349.00</span>
+        </div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#00d4aa20">🏦</div>
+          <div class="row-info"><span class="row-name">Bank Transfer</span><span class="row-sub">ACH · 1 min ago</span></div>
+          <span class="row-amount amount-green">+$2,400.00</span>
+        </div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#ff9f4320">🍎</div>
+          <div class="row-info"><span class="row-name">Apple Pay</span><span class="row-sub">Wallet · 3 min ago</span></div>
+          <span class="row-amount amount-green">+$89.99</span>
+        </div>
+        <div class="card-row">
+          <div class="row-icon" style="background:#635bff20">🔄</div>
+          <div class="row-info"><span class="row-name">Refund issued</span><span class="row-sub">Visa •••• 1234 · 10 min ago</span></div>
+          <span class="row-amount amount-red">−$45.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="section-label">Payments</div>
+    <h2>Everything you need to get paid — globally.</h2>
+    <p>From one-time purchases to complex global payment flows, Stripe Payments covers every use case with a single unified API.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#635bff,#4f46e5)">💳</div>
+        <h3>Card Payments</h3>
+        <p>Accept all major cards globally with smart routing that maximises authorization rates.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#00d4aa,#00a37a)">🏦</div>
+        <h3>Bank Transfers</h3>
+        <p>Support ACH, SEPA, BACS, and more bank transfer methods in every major market.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#ff7043,#e64a19)">📱</div>
+        <h3>Digital Wallets</h3>
+        <p>Apple Pay, Google Pay, WeChat Pay, and other local wallets, all with one integration.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#f7b731,#e67e22)">🌍</div>
+        <h3>135+ Currencies</h3>
+        <p>Present prices in your customers' local currency to increase conversions worldwide.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#a855f7,#7c3aed)">⚡</div>
+        <h3>Instant Payouts</h3>
+        <p>Get funds into your bank account in minutes, 24/7, any day of the year.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#06b6d4,#0284c7)">🔐</div>
+        <h3>3D Secure</h3>
+        <p>Intelligent authentication that reduces friction for good customers and blocks fraud.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="code-section">
+    <div>
+      <div class="section-label" style="color:#a0b4ff">Integration</div>
+      <h2>One API, every payment method.</h2>
+      <p>Add a new payment method to your checkout in a single line of code. No separate integrations needed.</p>
+      <a href="#" class="btn-primary">View full docs →</a>
+    </div>
+    <div class="code-block">
+      <div class="code-topbar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="code-fname">checkout.js</span>
+      </div>
+      <pre><code><span class="c-purple">const</span> session <span class="c-blue">=</span> <span class="c-purple">await</span>
+  stripe.checkout.sessions.<span class="c-yellow">create</span>({
+    payment_method_types: [
+      <span class="c-green">'card'</span>,
+      <span class="c-green">'apple_pay'</span>,
+      <span class="c-green">'google_pay'</span>,
+      <span class="c-green">'sepa_debit'</span>,
+    ],
+    line_items: [{
+      price: <span class="c-orange">priceId</span>,
+      quantity: <span class="c-orange">1</span>,
+    }],
+    mode: <span class="c-green">'payment'</span>,
+    success_url: <span class="c-green">'https://example.com/success'</span>,
+  });
+<span class="c-gray">// Redirect customer to session.url</span></code></pre>
+    </div>
+  </section>
+
+  <div class="stats-row">
+    <div class="stat-item"><div class="stat-num">$1T+</div><div class="stat-label">Processed annually</div></div>
+    <div class="stat-item"><div class="stat-num">135+</div><div class="stat-label">Currencies supported</div></div>
+    <div class="stat-item"><div class="stat-num">40+</div><div class="stat-label">Payment methods</div></div>
+    <div class="stat-item"><div class="stat-num">99.99%</div><div class="stat-label">Uptime SLA</div></div>
+  </div>
+
+  <div class="cta-strip">
+    <h2>Start accepting payments today.</h2>
+    <p>No setup fees. No monthly fees. Pay as you go.</p>
+    <a href="#" class="btn-white">Create your account →</a>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Stripe, Inc. — <a href="index.html">Back to Stripe Home</a></p>
+      <p>Redesigned by Kiro</p>
+    </div>
+  </footer>
+  <script src="product.js"></script>
+</body>
+</html>

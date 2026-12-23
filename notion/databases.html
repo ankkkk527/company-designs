@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Databases — Notion</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="product.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="brand-icon">N</div>
+      <a href="index.html" style="text-decoration:none"><span class="brand-name">Notion</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="databases.html" style="color:#065f46">Product</a></li>
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Resources</a></li>
+      <li><a href="#">Pricing</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-plain">Log in</a>
+      <a href="#" class="btn-nav-dark">Get Notion free →</a>
+    </div>
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="index.html">Notion</a><span>›</span>
+    <a href="#">Product</a><span>›</span>
+    <span>Databases</span>
+  </div>
+
+  <section class="page-hero hero-database">
+    <div class="hero-content">
+      <span class="hero-badge badge-green">🗄️ Databases</span>
+      <h1>Your data,<br/>every view.</h1>
+      <p>One database, six powerful views — table, board, gallery, timeline, calendar, and list. Switch between them instantly without duplicating data.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-dark">Build a database</a>
+        <a href="#" class="btn-outline">View templates →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="notion-window">
+        <div class="window-bar">
+          <span class="wdot wdot-r"></span>
+          <span class="wdot wdot-y"></span>
+          <span class="wdot wdot-g"></span>
+          <span class="window-title">📊 Content Calendar</span>
+        </div>
+        <div class="window-body">
+          <!-- View switcher -->
+          <div style="display:flex;gap:4px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #e9e9e7">
+            <span style="font-size:12px;padding:4px 10px;border-radius:6px;background:#191919;color:white;cursor:pointer">📋 Table</span>
+            <span style="font-size:12px;padding:4px 10px;border-radius:6px;cursor:pointer;color:#9b9a97">🗂️ Board</span>
+            <span style="font-size:12px;padding:4px 10px;border-radius:6px;cursor:pointer;color:#9b9a97">📅 Calendar</span>
+            <span style="font-size:12px;padding:4px 10px;border-radius:6px;cursor:pointer;color:#9b9a97">🖼️ Gallery</span>
+          </div>
+          <!-- Table -->
+          <div style="font-size:11px;color:#9b9a97;display:grid;grid-template-columns:1fr 80px 80px;gap:8px;padding:0 4px;margin-bottom:8px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px">
+            <span>Title</span><span>Status</span><span>Date</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:4px">
+            <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:8px;padding:8px 4px;border-radius:6px;font-size:13px;align-items:center" class="n-block">
+              <span>Blog post: AI features</span>
+              <span class="mini-tag tag-green" style="font-size:10px">Done</span>
+              <span style="color:#9b9a97;font-size:12px">Jan 10</span>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:8px;padding:8px 4px;border-radius:6px;font-size:13px;align-items:center" class="n-block">
+              <span>Product launch video</span>
+              <span class="mini-tag tag-blue" style="font-size:10px">In Progress</span>
+              <span style="color:#9b9a97;font-size:12px">Jan 15</span>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:8px;padding:8px 4px;border-radius:6px;font-size:13px;align-items:center" class="n-block">
+              <span>Social media kit</span>
+              <span class="mini-tag tag-gray" style="font-size:10px">Planned</span>
+              <span style="color:#9b9a97;font-size:12px">Jan 20</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="section-label">Databases</div>
+    <h2>Six views. One source of truth.</h2>
+    <p>No matter how you think about your data, there's a view for it. And every view stays in sync automatically.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📋</div>
+        <h3>Table View</h3>
+        <p>A spreadsheet-like view for managing structured data with custom properties and filters.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗂️</div>
+        <h3>Board View</h3>
+        <p>Kanban-style board to manage workflows, track progress, and move cards across stages.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📅</div>
+        <h3>Calendar View</h3>
+        <p>Visualize your database on a monthly or weekly calendar by any date property.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Timeline View</h3>
+        <p>Gantt-style timeline for project planning with adjustable start and end dates.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🖼️</div>
+        <h3>Gallery View</h3>
+        <p>Visual card grid perfect for portfolios, mood boards, and image-heavy content.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔗</div>
+        <h3>Relations & Rollups</h3>
+        <p>Link databases together and roll up properties to calculate totals, averages, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="templates-section">
+    <h2>Database templates</h2>
+    <div class="templates-grid">
+      <a class="template-card" href="#">
+        <div class="template-preview" style="background:#f0fff4">📊</div>
+        <div class="template-info"><div class="template-name">Content Calendar</div><div class="template-cat">Marketing</div></div>
+      </a>
+      <a class="template-card" href="#">
+        <div class="template-preview" style="background:#f0f4ff">🐛</div>
+        <div class="template-info"><div class="template-name">Bug Tracker</div><div class="template-cat">Engineering</div></div>
+      </a>
+      <a class="template-card" href="#">
+        <div class="template-preview" style="background:#fff7f0">👥</div>
+        <div class="template-info"><div class="template-name">CRM</div><div class="template-cat">Sales</div></div>
+      </a>
+      <a class="template-card" href="#">
+        <div class="template-preview" style="background:#fdf4ff">📚</div>
+        <div class="template-info"><div class="template-name">Reading List</div><div class="template-cat">Personal</div></div>
+      </a>
+    </div>
+  </section>
+
+  <div class="cta-section">
+    <div class="cta-icon">N</div>
+    <h2>Build your first database.</h2>
+    <p>Free forever. No credit card needed.</p>
+    <a href="#" class="btn-dark">Get Notion free →</a>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Notion Labs, Inc. — <a href="index.html">Back to Notion Home</a></p>
+      <p>Redesigned by Kiro</p>
+    </div>
+  </footer>
+  <script src="product.js"></script>
+</body>
+</html>

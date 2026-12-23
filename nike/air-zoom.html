@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Air Zoom Pegasus 41 — Nike</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="product.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo"><a href="index.html">
+      <svg width="60" height="22" viewBox="0 0 1200 420" fill="currentColor"><path d="M0 420L1200 0L240 420z"/></svg>
+    </a></div>
+    <ul class="nav-links">
+      <li><a href="#">New & Featured</a></li><li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li><li><a href="#">Kids</a></li><li><a href="#">Sale</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-btn">🔍</a>
+      <a href="#" class="icon-btn">🛒</a>
+    </div>
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="index.html">Nike</a><span>›</span>
+    <a href="running.html">Running</a><span>›</span>
+    <span>Air Zoom Pegasus 41</span>
+  </div>
+
+  <section class="product-detail">
+    <div class="product-detail-visual" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb)">
+      <div>
+        <div class="big-shoe shoe-blue"></div>
+        <div class="shoe-shadow-big"></div>
+      </div>
+    </div>
+    <div class="product-detail-info">
+      <div class="detail-category">Running · Road Running</div>
+      <h1>Air Zoom<br/>Pegasus 41</h1>
+      <div class="detail-price">$130</div>
+
+      <p class="detail-desc">The Nike Pegasus 41 delivers a smooth, responsive ride with updated Air Zoom cushioning under the forefoot — giving you a bouncy feel that keeps your stride light and efficient for miles.</p>
+
+      <div style="margin-bottom:8px; font-size:13px; font-weight:700">Select Color:</div>
+      <div class="selected-color-name" id="color-display">Blue/Black <span>— Volt Mix</span></div>
+      <div class="detail-colors">
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Blue/Black', '#1565c0', 'Volt Mix')">
+          <div class="detail-color-opt active" style="background:#1565c0" data-color="Blue/Black" data-bg="#1565c0"></div>
+          <span class="color-swatch-label">Blue</span>
+        </div>
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Black/White', '#111', 'Classic')">
+          <div class="detail-color-opt" style="background:#111" data-color="Black/White" data-bg="#111"></div>
+          <span class="color-swatch-label">Black</span>
+        </div>
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Red/White', '#e53935', 'Race Red')">
+          <div class="detail-color-opt" style="background:#e53935" data-color="Red/White" data-bg="#e53935"></div>
+          <span class="color-swatch-label">Red</span>
+        </div>
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Cool Grey', '#757575', 'Neutral')">
+          <div class="detail-color-opt" style="background:#757575" data-color="Cool Grey" data-bg="#757575"></div>
+          <span class="color-swatch-label">Grey</span>
+        </div>
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Volt Green', '#558b2f', 'Volt')">
+          <div class="detail-color-opt" style="background:#558b2f" data-color="Volt Green" data-bg="#558b2f"></div>
+          <span class="color-swatch-label">Volt</span>
+        </div>
+        <div class="color-swatch-wrap" onclick="selectColor(this, 'Team Orange', '#e65100', 'Orange')">
+          <div class="detail-color-opt" style="background:#e65100" data-color="Team Orange" data-bg="#e65100"></div>
+          <span class="color-swatch-label">Orange</span>
+        </div>
+      </div>
+
+      <div class="size-label">
+        <span>Select Size</span>
+        <span class="size-guide">Size Guide</span>
+      </div>
+      <div class="sizes">
+        <button class="size-btn">US 7</button>
+        <button class="size-btn active">US 8</button>
+        <button class="size-btn">US 8.5</button>
+        <button class="size-btn">US 9</button>
+        <button class="size-btn">US 9.5</button>
+        <button class="size-btn">US 10</button>
+        <button class="size-btn unavailable">US 10.5</button>
+        <button class="size-btn">US 11</button>
+        <button class="size-btn">US 12</button>
+      </div>
+
+      <div class="detail-actions">
+        <button class="btn-add-bag">Add to Bag</button>
+        <button class="btn-favorite">♡ Favorite</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Nike, Inc. — <a href="index.html">Back to Nike Home</a></p>
+      <p>Redesigned by Kiro</p>
+    </div>
+  </footer>
+  <script src="product.js"></script>
+</body>
+</html>
